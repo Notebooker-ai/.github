@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://notebooker.ai/assets/images/logo-wordmark.png" alt="Notebooker" width="320">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://notebooker.ai/assets/images/logo-wordmark-dark.png">
+  <img src="https://notebooker.ai/assets/images/logo-wordmark.png" alt="Notebooker.ai" width="320">
+</picture>
 
 ### Save anything. Chat with everything.
 
